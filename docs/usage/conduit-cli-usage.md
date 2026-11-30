@@ -428,10 +428,6 @@ The token is generated randomly for each process and is no longer valid once the
 
 The HTTP listener accepts only numeric loopback addresses. It is **not** an OAuth-protected, multi-user MCP service and must not be exposed on a LAN or public network. Treat the printed bearer token as a secret; other local processes with access to it may be able to use the active user's Conduit credentials through this MCP server.
 
-#### Choosing the right deployment
-
-Use `conduit mcp` for a single user, a local application, or a client that can start a process over SSH. Use the separate `conduit-mcp` service when multiple users need shared access through OAuth, with or without a LiteLLM gateway.
-
 ## Advanced Querying with JSONPath
 
 The `describe` command supports JSONPath filtering, which is useful for scripting and extracting specific information from transfers.

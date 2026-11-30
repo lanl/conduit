@@ -166,7 +166,7 @@ LiteLLM supports two relevant user-oriented OAuth approaches for this deployment
 
 ### Delegated OAuth
 
-Delegated OAuth is well suited to centrally managed deployments where clients support interactive OAuth and should not need to manage LiteLLM virtual keys themselves.
+[Delegated OAuth](https://docs.litellm.ai/docs/mcp_oauth_passthrough#oauth_delegate) is well suited to centrally managed deployments where clients support interactive OAuth and should not need to manage LiteLLM virtual keys themselves.
 
 ```yaml
 mcp_servers:
@@ -225,9 +225,9 @@ https://client.example.com/oauth/clients/mcp:conduit/callback
 
 Allow only known callback origins and configure trusted forwarded headers correctly at the reverse proxy.
 
-### Authorization Code via LiteLLM
+### Interactive OAuth via LiteLLM (PKCE)
 
-The authorization-code flow is useful when individual users have their own LiteLLM identities and virtual keys. LiteLLM manages the upstream OAuth consent flow and stores each user's token against their LiteLLM user identity.
+The [Interactive OAuth (PKCE)](https://docs.litellm.ai/docs/mcp_oauth#interactive-oauth-pkce) flow is useful when individual users have their own LiteLLM identities and virtual keys. LiteLLM manages the upstream OAuth consent flow and stores each user's token against their LiteLLM user identity.
 
 ```yaml
 mcp_servers:
